@@ -1,0 +1,23 @@
+BARBEARIA DOS PARÇAS — SITE INSTITUCIONAL
+
+COMO ABRIR
+1. Extraia o arquivo ZIP.
+2. Abra a pasta barbearia_dos_parcas_site.
+3. Clique duas vezes em index.html para visualizar no navegador.
+   Para publicar, envie a pasta inteira para a hospedagem.
+
+CONFIGURAR O WHATSAPP
+1. Abra js/script.js.
+2. Troque SEU_NUMERO_AQUI pelo número da barbearia com 55 + DDD + número.
+   Exemplo fictício: 5561999999999.
+3. Salve o arquivo.
+
+PERSONALIZAR
+- Endereço e informações de contato: edite index.html na seção #contato.
+- Fotos da galeria: substitua os endereços das imagens no index.html por fotos próprias.
+- Logo: substitua img/logo-barbearia.png mantendo o mesmo nome de arquivo.
+
+OBSERVAÇÕES
+- Site institucional, sem painel administrativo ou banco de dados.
+- Bootstrap e fontes são carregados pela internet (CDN/Google Fonts).
+- Preços e horários não foram inventados; consulte a barbearia para informar os dados corretos.
